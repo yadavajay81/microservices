@@ -1,0 +1,14 @@
+spring:
+  config:
+    activate:
+      on-profile: "prod"
+build:
+  version: "prod-card-1.0"
+cards:
+    message: "Welcome to the Cards Service Prod"
+    contactDetails:
+        name: "Ajay Yadav - Developer Prod"
+        email: "yadavajay.81@gmail.com"
+    onCallSupport:
+        -(314) 498-8351
+        -(314) 498-8352

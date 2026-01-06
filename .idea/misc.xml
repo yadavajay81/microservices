@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/section2/out/production/section2/pom.xml" />
+        <option value="$PROJECT_DIR$/section2/cards/pom.xml" />
+        <option value="$PROJECT_DIR$/section2/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/section2/accounts - Copy/pom.xml" />
+        <option value="$PROJECT_DIR$/section4/cards/pom.xml" />
+        <option value="$PROJECT_DIR$/section4/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/section4/accounts/pom.xml" />
+        <option value="$PROJECT_DIR$/section6/v1-springboot/cards/pom.xml" />
+        <option value="$PROJECT_DIR$/section6/v1-springboot/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/section6/v1-springboot/accounts/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-1/cards/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-1/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-1/accounts/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-1/getexternalapi/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-old/cards/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-old/loans/pom.xml" />
+        <option value="$PROJECT_DIR$/section2-old/accounts/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" default="true" project-jdk-name="24" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

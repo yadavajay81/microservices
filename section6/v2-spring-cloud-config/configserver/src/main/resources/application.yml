@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: "Configserver"
+
+server:
+    port: 8071

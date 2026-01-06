@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+accounts:
+  message: "Welcome to the Accounts Service QA"
+  contactDetails:
+    name: "Ajay Yadav - Developer QA"
+    email: "yadavajay.81@gmail.com"
+  onCallSupport:
+    -(314) 498-8351
+    -(314) 498-8352

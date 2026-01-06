@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+accounts:
+  message: "Welcome to the Accounts Service from local"
+  contactDetails:
+    name: "Ajay Yadav - Developer"
+    email: "yadavajay.81@gmail.com"
+  onCallSupport:
+    -(314) 498-8351
+    -(314) 498-8352

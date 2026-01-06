@@ -1,0 +1,35 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driverClassName: org.h2.Driver
+    username: sa
+    password: ''
+  h2:
+    console:
+      enabled: true
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  config:
+    import:
+      - "accounts_qa.yml"
+      - "accounts_prod.yml"
+  profiles:
+    active:
+      - "default"
+
+build:
+  version: "3.0"
+
+accounts:
+  message: "Welcome to the Accounts Service from local"
+  contactDetails:
+    name: "Ajay Yadav - Developer"
+    email: "yadavajay.81@gmail.com"
+  onCallSupport:
+    -(314) 498-8351
+    -(314) 498-8352

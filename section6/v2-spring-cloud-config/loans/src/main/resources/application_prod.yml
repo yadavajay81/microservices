@@ -1,0 +1,14 @@
+spring:
+  config:
+    activate:
+      on-profile: "prod"
+
+build:
+  version: "loans-prod-1.0"
+loans:
+  message: "Welcome to the Loans Service QA"
+  contactDetails:
+    name: "Ajay Yadav - Developer QA"
+    email: "yadavajay.81@gmail.com"
+  onCallSupport:
+    -(314) 498-8351

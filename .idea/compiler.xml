@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="loans (5)" />
+        <module name="accounts (5)" />
+        <module name="getexternalapi" />
+      </profile>
+      <profile name="Annotation profile for cards (2) (com.ajaybank)" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="cards (2) (com.ajaybank)" />
+      </profile>
+      <profile name="Annotation profile for cards" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="cards" />
+        <module name="loans (2)" />
+        <module name="cards (1)" />
+        <module name="cards (2)" />
+        <module name="loans (1)" />
+        <module name="cards (3)" />
+        <module name="loans" />
+        <module name="cards (4)" />
+        <module name="loans (3)" />
+        <module name="cards (3) (com.ajaybank)" />
+        <module name="loans (3) (com.ajaybank)" />
+      </profile>
+      <profile name="Annotation profile for loans" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="loans (1) (com.ajaybank)" />
+        <module name="accounts (4)" />
+        <module name="loans (2) (com.ajaybank)" />
+        <module name="accounts (3)" />
+        <module name="accounts (2)" />
+        <module name="loans (4)" />
+        <module name="accounts (1)" />
+        <module name="cards (5)" />
+        <module name="accounts" />
+        <module name="cards (1) (com.ajaybank)" />
+      </profile>
+      <profile name="Annotation profile for cards (6)" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="cards (6)" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="accounts" options="-parameters" />
+      <module name="accounts (1)" options="-parameters" />
+      <module name="accounts (2)" options="-parameters" />
+      <module name="accounts (3)" options="-parameters" />
+      <module name="accounts (4)" options="-parameters" />
+      <module name="accounts (5)" options="-parameters" />
+      <module name="cards" options="-parameters" />
+      <module name="cards (1)" options="-parameters" />
+      <module name="cards (1) (com.ajaybank)" options="-parameters" />
+      <module name="cards (2)" options="-parameters" />
+      <module name="cards (2) (com.ajaybank)" options="-parameters" />
+      <module name="cards (3)" options="-parameters" />
+      <module name="cards (3) (com.ajaybank)" options="-parameters" />
+      <module name="cards (4)" options="-parameters" />
+      <module name="cards (5)" options="-parameters" />
+      <module name="cards (6)" options="-parameters" />
+      <module name="getexternalapi" options="-parameters" />
+      <module name="loans" options="-parameters" />
+      <module name="loans (1)" options="-parameters" />
+      <module name="loans (1) (com.ajaybank)" options="-parameters" />
+      <module name="loans (2)" options="-parameters" />
+      <module name="loans (2) (com.ajaybank)" options="-parameters" />
+      <module name="loans (3)" options="-parameters" />
+      <module name="loans (3) (com.ajaybank)" options="-parameters" />
+      <module name="loans (4)" options="-parameters" />
+      <module name="loans (5)" options="-parameters" />
+    </option>
+  </component>
+</project>
